@@ -25,3 +25,12 @@ Heute habe ich weiter an meiner Website LJ Digital gearbeitet. Dabei habe ich HT
 #### Tagesreflexion
 
 Heute habe ich weiter an einer Website gearbeitet. Danach habe ich mit der Planung für einen Kalorientracker begonnen und mir überlegt, welche Funktionen er haben soll. Die Planung hilft mir, später strukturierter zu programmieren. Nächstes Mal möchte ich mit der Umsetzung des Kalorientrackers starten.
+
+### Planung 04.12.2026
+
+- [x] An einem Logo gearbeitet
+- [x] HTML aufgefrischt
+
+#### Tagesreflexion
+
+Heute habe ich an einem Logo gearbeitet und verschiedene Ideen ausprobiert. Danach habe ich mein HTML-Wissen aufgefrischt, damit ich die Grundlagen wieder sicher kann. Es hat mir geholfen, Gelerntes zu wiederholen. Nächstes Mal möchte ich das Logo fertigstellen und weiter an meinen Projekten arbeiten.
