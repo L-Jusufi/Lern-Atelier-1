@@ -34,3 +34,12 @@ Heute habe ich weiter an einer Website gearbeitet. Danach habe ich mit der Planu
 #### Tagesreflexion
 
 Heute habe ich an einem Logo gearbeitet und verschiedene Ideen ausprobiert. Danach habe ich mein HTML-Wissen aufgefrischt, damit ich die Grundlagen wieder sicher kann. Es hat mir geholfen, Gelerntes zu wiederholen. Nächstes Mal möchte ich das Logo fertigstellen und weiter an meinen Projekten arbeiten.
+
+### Planung 11.12.2026
+
+- [x] An meiner Website weitergearbeitet
+- [x] Python geübt
+
+#### Tagesreflexion
+
+Heute habe ich weiter an meiner Website gearbeitet. Danach habe ich mit Python geübt, um meine Grundlagen zu festigen. Es war gut, zwischen Webdesign und Programmieren abzuwechseln. Nächstes Mal möchte ich bei beidem dranbleiben und weitere Fortschritte machen.
