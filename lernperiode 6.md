@@ -43,3 +43,9 @@ Heute habe ich an einem Logo gearbeitet und verschiedene Ideen ausprobiert. Dana
 #### Tagesreflexion
 
 Heute habe ich weiter an meiner Website gearbeitet. Danach habe ich mit Python geübt, um meine Grundlagen zu festigen. Es war gut, zwischen Webdesign und Programmieren abzuwechseln. Nächstes Mal möchte ich bei beidem dranbleiben und weitere Fortschritte machen.
+
+## Lernperiode Reflexion
+
+In dieser Lernperiode habe ich vor allem an meiner eigenen Website LJ Digital gearbeitet. Sie hat jetzt eine eigene Domain, mehr Leistungsseiten und Fixpreise. Daneben habe ich an einem Logo gearbeitet, mein HTML aufgefrischt und Python geübt. Für einen Kalorientracker habe ich die Planung gemacht, mit der Umsetzung habe ich aber noch nicht angefangen.
+
+Mein grösstes Lernresultat ist, dass ich HTML jetzt besser verstehe. Am meisten lerne ich, wenn ich etwas direkt an einem eigenen Projekt ausprobiere. Weniger gut war, dass ich an vielen Sachen gleichzeitig gearbeitet habe und deshalb nicht alles fertig wurde. In der nächsten Lernperiode möchte ich mir weniger vornehmen, das dafür abschliessen, und mit dem Kalorientracker starten.
